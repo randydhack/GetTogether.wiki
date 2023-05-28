@@ -1,1 +1,0 @@
-<img width="803" alt="image" src="https://github.com/randydhack/GetTogether/assets/113399691/82d13927-c44b-4302-8971-ce9e1e797f98">
