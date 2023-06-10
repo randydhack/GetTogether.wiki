@@ -17,7 +17,7 @@ The landing page (/) contains four sections vertically aligned.
 As a site visitor or authenticated user, I want to see a list of all groups.
 As a site visitor or authenticated user, when viewing all of the events, I want to be able to quickly switch to view all groups.
 
-Acceptance Criteria
+**Acceptance Criteria**
 * There must be two ways to get to the group list page: 1) On the Home page, click "See all groups" link in Section 3, or 2) On any page, open the user drop down menu and click the "View groups" menu option.
 * The group list page should contain two headers: a gray header with the text of "Events" and an underlined teal header with the text of "Groups".
 * The group list page should contain a caption of "Groups in Meetup".
@@ -39,7 +39,7 @@ The events list for a group will be covered in another feature.
 "Update" action will be covered in another feature.
 "Delete" action will be covered in another feature.
 
-Acceptance Criteria
+**Acceptance Criteria**
 * If the user click anywhere on a group item in the group list page, the user should be navigated to the group's detail page.
 * A group's details page should include: Breadcrumb link to return to the groups list, the group's image, name, location, number of events, the event type ("Public"/"Private"), the organizer, a "Join this group" button (red background), a "What we're about" heading, the group's description, and a list of all the group's events
 * There should be a centered dot (·) between the number of events and the event type ("Public"/"Private")
@@ -54,7 +54,7 @@ Acceptance Criteria
 ## User Stories
 As a site visitor or authenticated user, when viewing the details of a group, I want to see a list of events for that group sorted by event date with the newest at the top and oldest at the bottom.
 
-Acceptance Criteria
+**Acceptance Criteria**
 * The list of events on the group details page should begin with an "Events" heading followed by the number of total events for that group in parentheses.
 * The list of events on the group details page should be ordered by date of the event with the most upcoming events at the top. However, past events (events that have already happened), should be always be at the bottom of the list.
 * Each item in the list of events contains: Thumbnail image on the left of the date/time, start date, start time, title, and location of the event
@@ -68,7 +68,7 @@ As a site visitor or authenticated user, when I click any event list item, I wan
 As a site visitor or authenticated user, when viewing the details for an event, I want to see key information about the group as well.
 As a site visitor or authenticated user, when viewing the details of an event, I want to quickly jump back to the list of all events (e.g. breadcrumb link).
 
-Acceptance Criteria
+**Acceptance Criteria**
 * If the user click anywhere on an event item in the group list page, the user should be navigated to the event's detail page.
 * A event's details page should include: Breadcrumb link to return to the event list page (not the group's detail page), the event's name, the host of the event, image, event info box, and group info box.
 * The event info box should include: Clock icon with "START" and "END" labels, the associated dates & times, Money icon followed by price (with a dollar sign) or "FREE" (if the price is zero), a Map pin icon followed by "In person" or "Online", a "Description" heading, and the event's description
@@ -81,7 +81,7 @@ Acceptance Criteria
 As a site visitor or authenticated user, I want to view a list of all events.
 As a site visitor or authenticated user, when viewing all groups, I want to quickly switch to view all events.
 
-Acceptance Criteria
+**Acceptance Criteria**
 * There must be two ways to get to the event list page: 1) On the Home page, click "Find an event" link in Section 3, or 2) On any page, open the user drop down menu and click the "View events" menu option.
 * The event list page should contain two headers: an underlined teal header with the text of "Events" and a gray header with the text of "Groups".
 * The event list page should contain a caption of "Events in Meetup".
@@ -95,7 +95,7 @@ Acceptance Criteria
 As an authenticated user, I want to create a new group.
 As an authenticated user, when I successfully create a group, I want to see that group's details automatically.
 
-Acceptance Criteria
+**Acceptance Criteria**
 * The navigation bar should have a "Start a new group" link to the left of the user menu button when the current user is logged-in
 * If the user clicks anywhere on the "Start a new group" link in Section 3 of the landing page or in the navigation bar, they will be navigated to the create group form page with four sections.
 * The create group form page should have a title of "Start a New Group".
@@ -112,7 +112,7 @@ Acceptance Criteria
 ## User Stories
 As an authenticated user, when I click "Create event", I want to fill out a form to create a new event for the group.
 
-Acceptance Criteria
+**Acceptance Criteria**
 * If the "Create event" button on the group details page is clicked, the user should be navigated to the create event form page.
 * The create event form page should contain: Title: "Create a new event for " where <group name> is replaced with the name of the group that the event is being created for.
 * The create event form page should have a text input with a label of "What is the name of your event?" and a placeholder of "Event Name"
@@ -134,7 +134,7 @@ As an authenticated user, I want to update a group I created.
 NOTE:
 The image update on a group is not required for MVP.
 
-Acceptance Criteria
+**Acceptance Criteria**
 * Clicking "Update" on the group's detail page navigates the user to the update group form which looks like the same as the create a new group form, but pre-populated with the values stored in the database for that group, the title changed to "Update your Group", and with a submit button text of "Update Group". Image URL input on the update group form is optional for MVP.
 * Navigating to the update group form as a user who is logged-in but does not own the group or as a user who is not logged-in will not show the update group form and automatically navigate the user to the landing page.
 * When the update form submission is successful, the user is navigated to the updated group's details page.
@@ -145,7 +145,7 @@ Acceptance Criteria
 As an authenticated user, I want to delete a group I created.
 As an authenticated user, I want to be prompted to confirm deleting a group before it happens.
 
-Acceptance Criteria
+**Acceptance Criteria**
 * Clicking the "Delete" button on a group's details page will open a confirmation modal popup window that should contain: a Title: "Confirm Delete", a Message: "Are you sure you want to remove this group?", a Red button: "Yes (Delete Group)", and a Dark grey button: "No (Keep Group)".
 * Clicking the "Delete" button on the group's detail page should not delete the group. Clicking the "Yes (Delete Group)" button in the confirmation modal should delete the group.
 * After a group is deleted, it should be removed from the group list in the group list page. No refresh should be necessary.
@@ -156,7 +156,7 @@ Acceptance Criteria
 As an authenticated user, I want to delete an event I created.
 As an authenticated user, I want to be prompted to confirm deleting an event before it happens.
 
-Acceptance Criteria
+**Acceptance Criteria**
 * Clicking the "Delete" button on an event's details page will open a confirmation modal popup window that should contain: a Title: "Confirm Delete", a Message: "Are you sure you want to remove this event?", a Red button: "Yes (Delete Event)", and a Dark grey button: "No (Keep Event)".
 * Clicking the "Delete" button on the event's detail page should not delete the event. Clicking the "Yes (Delete Event)" button in the confirmation modal should delete the event.
 * After an event is deleted, it should be removed from the event list in the group's detail page and in the event list page. No refresh should be necessary.
