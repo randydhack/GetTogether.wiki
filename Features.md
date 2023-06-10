@@ -164,6 +164,7 @@ As an authenticated user, I want to be prompted to confirm deleting a group befo
 # Feature: Delete an Event
 ## User Stories
 As an authenticated user, I want to delete an event I created.
+
 As an authenticated user, I want to be prompted to confirm deleting an event before it happens.
 
 **Acceptance Criteria**
