@@ -30,9 +30,13 @@ As a site visitor or authenticated user, when viewing all of the events, I want 
 # Feature: View Group Details
 ## User Stories
 As a site visitor or authenticated user, I want to click anywhere on a group item in the list to see more details about the group.
+
 As a site visitor or authenticated user, I want the group details to start with a large view of the image, the group's name, location, number of events, Public/Private indicator, and the first and last name of the user who organized the group (that is, created it).
+
 As a site visitor or authenticated user, I want to see additional details for a group, including the organizer's first and last name, and the description under the heading "What we're about".
+
 As a site visitor or authenticated user, when viewing the details of a group, I want to quickly jump back to the list of all groups (e.g. breadcrumb link).
+
 NOTES:
 The events list for a group will be covered in another feature.
 "Join this group" action is out of the scope of the MVP.
@@ -65,7 +69,9 @@ As a site visitor or authenticated user, when viewing the details of a group, I 
 # Feature: View Event Details
 ## User Stories
 As a site visitor or authenticated user, when I click any event list item, I want to see the details of that event.
+
 As a site visitor or authenticated user, when viewing the details for an event, I want to see key information about the group as well.
+
 As a site visitor or authenticated user, when viewing the details of an event, I want to quickly jump back to the list of all events (e.g. breadcrumb link).
 
 **Acceptance Criteria**
@@ -79,6 +85,7 @@ As a site visitor or authenticated user, when viewing the details of an event, I
 # Feature: View List of All Events
 ## User Stories
 As a site visitor or authenticated user, I want to view a list of all events.
+
 As a site visitor or authenticated user, when viewing all groups, I want to quickly switch to view all events.
 
 **Acceptance Criteria**
@@ -93,6 +100,7 @@ As a site visitor or authenticated user, when viewing all groups, I want to quic
 # Feature: Create a Group
 ## User Stories
 As an authenticated user, I want to create a new group.
+
 As an authenticated user, when I successfully create a group, I want to see that group's details automatically.
 
 **Acceptance Criteria**
@@ -131,6 +139,7 @@ As an authenticated user, when I click "Create event", I want to fill out a form
 # Feature: Update a Group
 ## User Stories
 As an authenticated user, I want to update a group I created.
+
 NOTE:
 The image update on a group is not required for MVP.
 
@@ -143,6 +152,7 @@ The image update on a group is not required for MVP.
 # Feature: Delete a Group
 ## User Stories
 As an authenticated user, I want to delete a group I created.
+
 As an authenticated user, I want to be prompted to confirm deleting a group before it happens.
 
 **Acceptance Criteria**
