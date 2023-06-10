@@ -2,8 +2,8 @@
 ## User Stories
 As a site visitor, I want to see a friendly landing page explaining the features of the site, and guiding me to take the appropriate actions.
 
-Acceptance Criteria
-The landing page (/) contains four sections vertically aligned.
+**Acceptance Criteria**
+* The landing page (/) contains four sections vertically aligned.
 * Section 1 has a title and intro text on the left and an infographic on the right.
 * Section 2 has a subtitle and caption centered on the page.
 * Section 3 has three columns each with an icon, link with an underline and pointer cursor when the mouse rolls over it, and a caption.
